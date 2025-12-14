@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: dedf566a314406b42a265050fe125391
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gameManager: {instanceID: 0}
+  - completeLevelUI: {fileID: 3071453566552823196, guid: 9027d3f3b14327b4084b6fb2b162f6dd, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
